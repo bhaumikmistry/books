@@ -1,5 +1,43 @@
 [
   {
+    "title": "More Days at the Morisaki Bookshop",
+    "authors": [
+      "Satoshi Yagisawa"
+    ],
+    "publisher": "Manilla",
+    "publishedDate": "2024",
+    "description": "In this charming and emotionally resonant follow up to the internationally bestselling Days at the Morisaki Bookshop, Satoshi Yagisawa paints a poignant and thoughtful portrait of life, love, and how much books and bookstores mean to the people who love them.\r\n\r\nSet again in the beloved Japanese bookshop and nearby coffee shop in the Jimbocho neighborhood of Toyko, More Days at the Morisaki Bookshop deepens the relationship between Takako, her uncle Satoru , and the people in their lives. A new ",
+    "image": "https://covers.openlibrary.org/b/id/15235502-L.jpg",
+    "language": "en",
+    "averageRating": 0,
+    "ratingsCount": 0,
+    "categories": [
+      "General Fiction",
+      "Fiction and Literature"
+    ],
+    "pageCount": 176,
+    "isbn13": "9781786584328",
+    "googleBooks": {
+      "id": "OL52560288M",
+      "preview": "https://openlibrary.org/books/OL52560288M",
+      "info": "https://openlibrary.org/books/OL52560288M",
+      "canonical": "https://openlibrary.org/books/OL52560288M"
+    },
+    "issueNumber": 50,
+    "progressPercent": 100,
+    "read": 100,
+    "abandoned": false,
+    "state": "completed",
+    "startedAt": "2026-07-08T19:56:38.000Z",
+    "completedAt": "2026-11-19T03:32:08.000Z",
+    "timeToComplete": 11518530000,
+    "timeToCompleteFormatted": "4 months",
+    "userCategories": [
+      "general fiction",
+      "fiction and literature"
+    ]
+  },
+  {
     "title": "Forty Rules of Love",
     "authors": [
       "Elif Şafak"
@@ -324,41 +362,6 @@
     "abandoned": false,
     "state": "reading",
     "startedAt": "2026-07-08T20:02:50.000Z"
-  },
-  {
-    "title": "More Days at the Morisaki Bookshop",
-    "authors": [
-      "Satoshi Yagisawa"
-    ],
-    "publisher": "Manilla",
-    "publishedDate": "2024",
-    "description": "In this charming and emotionally resonant follow up to the internationally bestselling Days at the Morisaki Bookshop, Satoshi Yagisawa paints a poignant and thoughtful portrait of life, love, and how much books and bookstores mean to the people who love them.\r\n\r\nSet again in the beloved Japanese bookshop and nearby coffee shop in the Jimbocho neighborhood of Toyko, More Days at the Morisaki Bookshop deepens the relationship between Takako, her uncle Satoru , and the people in their lives. A new ",
-    "image": "https://covers.openlibrary.org/b/id/15235502-L.jpg",
-    "language": "en",
-    "averageRating": 0,
-    "ratingsCount": 0,
-    "categories": [
-      "General Fiction",
-      "Fiction and Literature"
-    ],
-    "pageCount": 176,
-    "isbn13": "9781786584328",
-    "googleBooks": {
-      "id": "OL52560288M",
-      "preview": "https://openlibrary.org/books/OL52560288M",
-      "info": "https://openlibrary.org/books/OL52560288M",
-      "canonical": "https://openlibrary.org/books/OL52560288M"
-    },
-    "issueNumber": 50,
-    "progressPercent": 50,
-    "read": 50,
-    "abandoned": false,
-    "state": "reading",
-    "startedAt": "2026-07-08T19:56:38.000Z",
-    "userCategories": [
-      "general fiction",
-      "fiction and literature"
-    ]
   },
   {
     "title": "The Goldfinch",
