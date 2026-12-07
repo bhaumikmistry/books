@@ -27,7 +27,7 @@
       "canonical": "https://openlibrary.org/books/OL33915434M"
     },
     "issueNumber": 61,
-    "progressPercent": 0,
+    "progressPercent": 100,
     "read": 100,
     "abandoned": false,
     "state": "completed",
@@ -71,7 +71,7 @@
       "canonical": "https://openlibrary.org/books/OL27630666M"
     },
     "issueNumber": 62,
-    "progressPercent": 0,
+    "progressPercent": 100,
     "read": 100,
     "abandoned": false,
     "state": "completed",
@@ -1746,7 +1746,7 @@
     "timeToCompleteFormatted": "55 minutes",
     "rating": 4.3,
     "userCategories": [
-      "2025"
+      "2026"
     ]
   },
   {
