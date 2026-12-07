@@ -1,5 +1,46 @@
 [
   {
+    "title": "The Stranger in the Lifeboat",
+    "authors": [
+      "Mitch Albom"
+    ],
+    "publisher": "Sphere",
+    "publishedDate": "2021",
+    "description": "Adrift in a raft after a deadly ship explosion, nine people struggle for survival at sea. Three days pass. Short on water, food and hope, they spot a man floating in the waves and pull him in. The man, strange and quiet, claims to be the Lord. Is the man who he claims to be? What actually caused the explosion? Are the survivors already in heaven, or are they in hell? Years later, when the empty life raft washes up on the island of Montserrat-- the events recounted in a notebook-- it falls to the",
+    "image": "https://covers.openlibrary.org/b/id/14598030-L.jpg",
+    "language": "en",
+    "averageRating": 0,
+    "ratingsCount": 0,
+    "categories": [
+      "Fiction, visionary & metaphysical",
+      "Fiction, religious",
+      "Fiction, family life, general",
+      "nyt:combined-print-and-e-book-fiction=2021-11-21",
+      "New York Times bestseller"
+    ],
+    "pageCount": 288,
+    "isbn13": "9780751584530",
+    "googleBooks": {
+      "id": "OL33915434M",
+      "preview": "https://openlibrary.org/books/OL33915434M",
+      "info": "https://openlibrary.org/books/OL33915434M",
+      "canonical": "https://openlibrary.org/books/OL33915434M"
+    },
+    "issueNumber": 61,
+    "progressPercent": 0,
+    "read": 0,
+    "abandoned": false,
+    "state": "reading",
+    "startedAt": "2026-12-07T16:08:41.000Z",
+    "userCategories": [
+      "nyt combined print and e book fiction...",
+      "new york times bestseller",
+      "fiction visionary and metaphysical",
+      "fiction religious",
+      "fiction family life general"
+    ]
+  },
+  {
     "title": "More Days at the Morisaki Bookshop",
     "authors": [
       "Satoshi Yagisawa"
