@@ -16,12 +16,14 @@ Book tracker powered by [Bookshelf Action](https://github.com/bhaumikmistry/book
 <!--start:bookshelf-action-->
 ### ⌛ Currently reading (3)
 
-[![The Stranger in the Lifeboat](https://images.weserv.nl/?url=https%3A%2F%2Fcovers.openlibrary.org%2Fb%2Fid%2F14598030-L.jpg&w=128&h=196&fit=contain)](https://github.com/bhaumikmistry/books/issues/61 "The Stranger in the Lifeboat by Mitch Albom")
+[![The Time Keeper](https://images.weserv.nl/?url=https%3A%2F%2Fcovers.openlibrary.org%2Fb%2Fid%2F12856235-L.jpg&w=128&h=196&fit=contain)](https://github.com/bhaumikmistry/books/issues/63 "The Time Keeper by Mitch Albom")
 [![Forty Rules of Love](https://images.weserv.nl/?url=https%3A%2F%2Fcovers.openlibrary.org%2Fb%2Fid%2F15125981-L.jpg&w=128&h=196&fit=contain)](https://github.com/bhaumikmistry/books/issues/58 "Forty Rules of Love by Elif Şafak")
 [![The Story Collector](https://images.weserv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FS%2Fcompressed.photo.goodreads.com%2Fbooks%2F1711733353i%2F205899692.jpg&w=128&h=196&fit=contain)](https://github.com/bhaumikmistry/books/issues/51 "The Story Collector by Evie Gaughan")
 
-### ✅ Completed (41)
+### ✅ Completed (43)
 
+[![The Stranger in the Lifeboat](https://images.weserv.nl/?url=https%3A%2F%2Fcovers.openlibrary.org%2Fb%2Fid%2F14598030-L.jpg&w=128&h=196&fit=contain)](https://github.com/bhaumikmistry/books/issues/61 "The Stranger in the Lifeboat by Mitch Albom completed in 1 minute on December 2026")
+[![Finding Chika](https://images.weserv.nl/?url=https%3A%2F%2Fcovers.openlibrary.org%2Fb%2Fid%2F12560514-L.jpg&w=128&h=196&fit=contain)](https://github.com/bhaumikmistry/books/issues/62 "Finding Chika by Mitch Albom completed in 42 seconds on December 2026")
 [![More Days at the Morisaki Bookshop](https://images.weserv.nl/?url=https%3A%2F%2Fcovers.openlibrary.org%2Fb%2Fid%2F15235502-L.jpg&w=128&h=196&fit=contain)](https://github.com/bhaumikmistry/books/issues/50 "More Days at the Morisaki Bookshop by Satoshi Yagisawa completed in 4 months on November 2026")
 [![The Year of Magical Thinking](https://images.weserv.nl/?url=https%3A%2F%2Fcovers.openlibrary.org%2Fb%2Fid%2F6614581-L.jpg&w=128&h=196&fit=contain)](https://github.com/bhaumikmistry/books/issues/56 "The Year of Magical Thinking by Joan Didion completed in 1 week on September 2026")
 [![When Breath Becomes Air](https://images.weserv.nl/?url=https%3A%2F%2Fcovers.openlibrary.org%2Fb%2Fid%2F12390254-L.jpg&w=128&h=196&fit=contain)](https://github.com/bhaumikmistry/books/issues/57 "When Breath Becomes Air by Paul Kalanithi completed in 1 week on September 2026")

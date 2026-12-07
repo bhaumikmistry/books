@@ -28,16 +28,105 @@
     },
     "issueNumber": 61,
     "progressPercent": 0,
-    "read": 0,
+    "read": 100,
     "abandoned": false,
-    "state": "reading",
+    "state": "completed",
     "startedAt": "2026-12-07T16:08:41.000Z",
+    "completedAt": "2026-12-07T16:10:17.000Z",
+    "timeToComplete": 96000,
+    "timeToCompleteFormatted": "1 minute",
     "userCategories": [
       "nyt combined print and e book fiction...",
       "new york times bestseller",
       "fiction visionary and metaphysical",
       "fiction religious",
       "fiction family life general"
+    ]
+  },
+  {
+    "title": "Finding Chika",
+    "authors": [
+      "Mitch Albom"
+    ],
+    "publisher": "Harper",
+    "publishedDate": "2019",
+    "description": "\"A young girl that is brought to an orphanage when her mother dies giving birth to her baby brother, where Albom meets Chika on one of his regular trips to Haiti at the orphanage he runs there – The Have Faith Haiti Orphanage in Port Au Prince. \r\nWhen it is brought to his attention that Chika needs medical attention that isn’t available in Haiti, he brings her to their home, hoping to find a cure for this girl that has stolen his heart.\" from Goodreads.com",
+    "image": "https://covers.openlibrary.org/b/id/12560514-L.jpg",
+    "language": "en",
+    "averageRating": 0,
+    "ratingsCount": 0,
+    "categories": [
+      "Terminally ill children",
+      "Terminally ill, biography",
+      "Haiti, history",
+      "Earthquakes",
+      "Orphans"
+    ],
+    "pageCount": 0,
+    "isbn13": "9780062952394",
+    "googleBooks": {
+      "id": "OL27630666M",
+      "preview": "https://openlibrary.org/books/OL27630666M",
+      "info": "https://openlibrary.org/books/OL27630666M",
+      "canonical": "https://openlibrary.org/books/OL27630666M"
+    },
+    "issueNumber": 62,
+    "progressPercent": 0,
+    "read": 100,
+    "abandoned": false,
+    "state": "completed",
+    "startedAt": "2026-12-07T16:09:34.000Z",
+    "completedAt": "2026-12-07T16:10:16.000Z",
+    "timeToComplete": 42000,
+    "timeToCompleteFormatted": "42 seconds",
+    "userCategories": [
+      "terminally ill children",
+      "terminally ill biography",
+      "haiti history",
+      "earthquakes",
+      "orphans"
+    ]
+  },
+  {
+    "title": "The Time Keeper",
+    "authors": [
+      "Mitch Albom"
+    ],
+    "publisher": "Hyperion",
+    "publishedDate": "2012",
+    "description": "In The Time Keeper, the inventor of the world's first clock is punished for trying to measure God's greatest gift. He is banished to a cave for centuries and forced to listen to the voices of all who come after him seeking more days, more years.",
+    "image": "https://covers.openlibrary.org/b/id/12856235-L.jpg",
+    "language": "en",
+    "averageRating": 0,
+    "ratingsCount": 0,
+    "categories": [
+      "Time",
+      "Fiction",
+      "Roman",
+      "Amerikanisches Englisch",
+      "nyt:combined-print-and-e-book-fiction=2012-09-23"
+    ],
+    "pageCount": 0,
+    "isbn10": "1624901409",
+    "isbn13": "9781624901409",
+    "googleBooks": {
+      "id": "OL26684451M",
+      "preview": "https://openlibrary.org/books/OL26684451M",
+      "info": "https://openlibrary.org/books/OL26684451M",
+      "canonical": "https://openlibrary.org/books/OL26684451M"
+    },
+    "issueNumber": 63,
+    "progressPercent": 30,
+    "read": 30,
+    "abandoned": false,
+    "state": "reading",
+    "startedAt": "2026-12-07T16:09:35.000Z",
+    "userCategories": [
+      "fiction",
+      "nyt combined print and e book fiction...",
+      "roman",
+      "time",
+      "amerikanisches englisch"
     ]
   },
   {
